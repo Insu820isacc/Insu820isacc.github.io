@@ -1,0 +1,15 @@
+---
+title: "CV"
+---
+
+# Curriculum Vitae {.unnumbered}
+
+::: icons
+[Download CV (PDF)](CV_InsuHwang.pdf){download="CV_InsuHwang.pdf"}
+:::
+
+```{=html}
+<object class="cv-viewer" data="CV_InsuHwang.pdf#view=FitH" type="application/pdf">
+  <p>Your browser can't display the PDF here. <a href="CV_InsuHwang.pdf">Open the CV</a> instead.</p>
+</object>
+```

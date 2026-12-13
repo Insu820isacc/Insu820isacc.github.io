@@ -1,0 +1,47 @@
+---
+title: "Teaching"
+---
+
+# Teaching {.unnumbered}
+
+::: role
+University of South Carolina
+:::
+
+### Teaching Assistant, Graduate
+
+-   **POLI 502: Introduction to Research Methods** (Instructor: Dr. Howard Liu), Fall 2026
+
+### Teaching Assistant, Undergraduate
+
+-   **POLI 393: Race and Science Fiction** (Instructor: Dr. Todd C. Shaw), Spring 2026
+-   **POLI 316: Comparative Politics** (Instructor: Dr. Kelan (Lilly) Lu), Fall 2025
+-   **POLI 201: Introduction to Politics** (Instructor: Dr. Elizabeth C. Connors), Spring 2025
+-   **POLI 201: Introduction to Politics** (Instructor: Dr. Chase Meyer), Fall 2024
+
+### Invited Lecture
+
+-   "Data Literacy for Political Science," POLI 101: Introduction to Global Politics, Fall 2025
+
+### Course Development
+
+-   POLI 502, MA in International Studies (MAIS) program (Instructor: Dr. Matthew Wilson), May--August 2025
+
+---
+## Teaching Material Development Project
+
+### **Data Literacy for Political Science (POLI-LIT)**
+
+:::role
+Project Leads: Edwina Chih-Yu Chen and Insu Hwang
+:::
+
+POLI-LIT is a teaching innovation project designed to integrate data literacy, research methods, and AI-assisted learning into political science education. We piloted this module in POLI 101: Introduction to Global Politics (University of South Carolina, Fall 2025) with approximately 80 students. The module is designed for introductory-level courses but is adaptable for other political science and social science courses.
+
+The module combines one in-person lecture with three online, self-paced units, each completion-based. It introduces students to data commonly used in political science research and develops their ability to interpret and visualize information responsibly, with the support of generative AI tools.
+
+**Supported by the Center for Teaching Excellence  GTA/TA Teaching Resource Development Grant (USC)**
+
+Published in APSA Educate [Here](https://educate.apsanet.org/resource/10-19-2026/poli-lit-political-science-data-literacy-module), October 2026. 
+
+[Github](https://github.com/EdwinaChen/POLI-LIT)

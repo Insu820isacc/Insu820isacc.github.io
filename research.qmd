@@ -1,0 +1,35 @@
+---
+title: "Research"
+---
+
+# Research {.unnumbered}
+
+## Under review
+
+::: pubs
+-  **Insu Hwang** "What is behind power of economic size? prevailing the network positional power."
+:::
+
+## Dissertation Research
+
+::: dissertation-box
+[Tentative dissertation chapters]{.status}
+
+::: pubs
+-   **Insu Hwang**. **"The Ending of the Globalized Network World? Network Fragmentation of the Global Semiconductor Value Chain (GSVC) under Major Power Rivalry."**
+
+-   **Insu Hwang**. **Weaponized 'Inter'dependence: The Bargaining Power of Secondary Hubs.**
+
+-   **Insu Hwang**. **"To be or Not to be: Firm's strategic choice under weaponized interdependence."**
+:::
+:::
+
+## Working Papers and Research in Progress
+
+::: pubs
+1.  **Insu Hwang**, Kaitlin Kirkley, Deki Peldon, Grace Tanner, and Elizabeth C. Connors. **"Research Note. Perceptions of Extrajudicial Killings: How Do Victim Behavior and Partisan Bias Shape Responses?"** 
+
+2.  Kelan (Lilly) Lu, **Insu Hwang**, and Jacob Carnevale. **"Ethnic Diversity and Foreign Direct Investment in Developing Countries: Does Host-Home Adversarial Relationship Matter?"** 
+
+3.  **Insu Hwang**. **"Foreign State Sponsorship to Armed Groups: From the View of Foreign States."**
+:::

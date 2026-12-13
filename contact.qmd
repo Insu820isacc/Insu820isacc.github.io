@@ -1,0 +1,11 @@
+---
+title: "Contact"
+---
+
+# Contact {.unnumbered}
+
+Department of Political Science\
+University of South Carolina\
+Office 353, Gambrell Hall\
+Columbia, SC 29208\
+[ihwang@email.sc.edu](mailto:ihwang@email.sc.edu)
